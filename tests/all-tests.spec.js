@@ -1,8 +1,6 @@
 const { test, expect } = require('@playwright/test');
 
-// ============================================
-// POSITIVE TEST CASES (24 tests - all should PASS)
-// ============================================
+//Positive Test Cases
 
 test('Pos_Fun_0001: Compound sentence with two joined ideas', async ({ page }) => {
   await page.goto('https://www.swifttranslator.com/');
@@ -268,9 +266,7 @@ test('Pos_Fun_0024: Converts a polite phrasing thanking', async ({ page }) => {
   console.log('✓ Pos_Fun_0024: PASS - Converts a polite phrasing thanking');
 });
 
-// ============================================
-// NEGATIVE TEST CASES (10 tests - all should FAIL)
-// ============================================
+//Negative Test Cases
 
 test('Neg_Fun_0001: Excessive spaces between words causes formating issues', async ({ page }) => {
   await page.goto('https://www.swifttranslator.com/');
@@ -382,9 +378,7 @@ test('Neg_Fun_0010: Mixed english phrase incorrectly converts single letter', as
   console.log('✗ Neg_Fun_0010: FAIL - Mixed english phrase incorrectly converts single letter');
 });
 
-// ============================================
-// UI TEST CASE (1 test)
-// ============================================
+//UI Test Case
 
 test('Pos_UI_0001: Sinhala output updates automatically in real-time while typing', async ({ page }) => {
   await page.goto('https://www.swifttranslator.com/');
